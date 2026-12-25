@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Jaime Drive Sync · Google Drive en Linux</title>
+  <link rel="stylesheet" href="sitio.css">
+  <link rel="icon" href="marca.svg">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header>
+    <a class="brand" href="index.html"><img src="marca.svg" width="36" height="36" alt="">Jaime Drive Sync</a>
+    <nav aria-label="Principal">
+      <a href="index.html" aria-current="page">Inicio</a>
+      <a href="privacidad.html">Privacidad</a>
+    </nav>
+  </header>
+  <main id="contenido">
+    <div class="hero">
+      <div>
+        <p class="label">Linux / rclone</p>
+        <h1>Tu Google Drive en una carpeta de Linux</h1>
+        <p>Jaime Drive Sync es una configuración personal de rclone que monta Google Drive en tu equipo. Puedes trabajar con tus archivos desde el gestor de archivos o la terminal.</p>
+        <a class="button" href="privacidad.html">Política de privacidad <span aria-hidden="true">→</span></a>
+      </div>
+      <img src="montaje.svg" width="460" height="410" alt="">
+    </div>
+    <section class="steps">
+      <h2>Cómo funciona el montaje</h2>
+      <ol>
+        <li><h3>Autoriza el acceso</h3>Al configurar rclone, Google te pide permiso mediante OAuth 2.0. Tu contraseña se queda en Google.</li>
+        <li><h3>Trabaja desde Linux</h3>El permiso completo de Drive permite a rclone listar, leer, crear, modificar y eliminar archivos por orden tuya, incluso los que ya existían.</li>
+        <li><h3>Comprueba los cambios</h3>Las escrituras pasan por una caché local antes de subirse. Espera a que terminen. Borrar en la carpeta montada también puede borrar en Drive.</li>
+      </ol>
+    </section>
+    <aside><strong>Este sitio es informativo.</strong> No inicia sesión ni accede a tu unidad. La conexión con Google se realiza desde rclone en tu equipo. <a href="privacidad.html#soporte">Contacto de soporte</a></aside>
+  </main>
+  <footer>
+    <span>Jaime Drive Sync · Proyecto personal</span>
+    <a href="privacidad.html">Política de privacidad</a>
+  </footer>
+</body>
+</html>

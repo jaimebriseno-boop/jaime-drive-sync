@@ -1,0 +1,77 @@
+* { box-sizing: border-box }
+body {
+  margin: auto;
+  width: min(1120px, 90%);
+  color: #354f48;
+  background: #fdfcf7;
+  font: 1.06rem/1.65 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+header, footer, nav, .brand, .button {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+header, footer {
+  justify-content: space-between;
+  padding: 1.4rem 0;
+  font-size: 1rem;
+  gap: .75rem;
+}
+header { border-bottom: 1px solid #c8d9ce }
+footer { border-top: 1px solid #c8d9ce; margin-top: 3.5rem }
+a { color: #126049; text-underline-offset: .25em }
+a:hover { color: #122e27; text-decoration-thickness: 2px }
+:focus-visible { outline: 3px solid #99420b; outline-offset: 5px }
+.skip { position: absolute; top: -10rem; padding: .6rem; background: white }
+.skip:focus { top: .6rem }
+.brand, h1, h2, h3, strong { color: #113d33 }
+.brand { font-size: 1.16rem; font-weight: 750; gap: .7rem; text-decoration: none }
+nav a { padding: .5rem 0; text-decoration: none }
+[aria-current] { text-decoration: underline 2px; font-weight: 700 }
+.hero, .steps ol { display: grid; gap: 4%; grid-template-columns: 54% 42%; align-items: center }
+.hero, article { margin: clamp(2.5rem, 6vw, 5rem) auto }
+.hero img { width: 100%; height: auto }
+.label, .steps li::before {
+  color: #21644e;
+  font: bold .86rem/1.5 monospace;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+h1, h2, h3 { line-height: 1.13; letter-spacing: -.035em; text-wrap: balance }
+h1 { font-size: clamp(2.2rem, 5vw, 4.2rem); margin: .25em 0 }
+h2 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 1.5em 0 .65em }
+h3 { font-size: 1.3rem; margin: .65em 0 }
+.hero p:not(.label) { max-width: 49ch; font-size: 1.15rem }
+.button {
+  display: inline-flex;
+  background: #13483d;
+  color: white;
+  border-radius: .8rem;
+  padding: .85rem 1.25rem;
+  text-decoration: none;
+  font-weight: 650;
+  margin-top: .5rem;
+  gap: .7rem;
+}
+.button span { color: #c7fc9d; font-size: 1.4rem; line-height: 1 }
+.button:hover { background: #092c24; color: white }
+.steps ol { grid-template-columns: repeat(3,1fr); padding: 0; align-items: start; list-style: none }
+.steps li { border-top: 1px solid #aac7b9; padding-top: 1rem }
+.steps li::before { content: counter(list-item, decimal-leading-zero) }
+aside { margin-top: 3rem; background: #e7f3eb; padding: 1.4rem; border-radius: 1rem }
+article { max-width: 70ch }
+article h1 { font-size: clamp(2.2rem, 5vw, 3.5rem) }
+article li { margin-bottom: .8rem }
+article ol { padding-left: 1.6rem }
+code { font-size: .92em; background: #e7f3eb }
+@media (max-width: 800px) {
+  .hero, .steps ol { grid-template-columns: 1fr; gap: 1.6rem }
+  .hero img { max-width: 420px; justify-self: center }
+  .hero p:not(.label) { max-width: none }
+}
+@media (max-width: 480px) {
+  header { flex-direction: column; padding-bottom: .5rem }
+  .button { font-size: 1rem; padding-inline: .9rem }
+}

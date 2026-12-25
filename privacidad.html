@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Política de privacidad · Jaime Drive Sync</title>
+  <link rel="stylesheet" href="sitio.css">
+  <link rel="icon" href="marca.svg">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header>
+    <a class="brand" href="index.html"><img src="marca.svg" width="36" height="36" alt="">Jaime Drive Sync</a>
+    <nav aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="privacidad.html" aria-current="page">Privacidad</a>
+    </nav>
+  </header>
+  <main id="contenido">
+    <article>
+      <p class="label">Jaime Drive Sync</p>
+      <h1>Política de privacidad</h1>
+      <p>Actualizada el <time datetime="2026-12-25">25 de diciembre de 2026</time></p>
+      <h2>El sitio y el cliente local</h2>
+      <p>Esta web explica una configuración personal de rclone para Linux. No recibe archivos ni credenciales de Google, no instala cookies y no incluye analítica ni rastreadores. El proveedor de alojamiento puede registrar datos técnicos de la visita, como la dirección IP, para prestar y proteger el servicio.</p>
+      <h2>Qué autoriza Google</h2>
+      <p>Cuando configuras el montaje, inicias sesión en Google y decides si autorizas a Jaime Drive Sync mediante OAuth 2.0. Google entrega a rclone tokens de acceso y renovación que permiten mantener la conexión sin guardar tu contraseña de Google.</p>
+      <p>El permiso completo <code>https://www.googleapis.com/auth/drive</code> abarca todos los archivos de Drive a los que tu cuenta tiene acceso, dentro de tus permisos. Montar la unidad completa requiere poder recorrer carpetas y trabajar con archivos existentes sin seleccionarlos uno por uno.</p>
+      <h2>Uso y transferencia de datos</h2>
+      <p>Rclone consulta nombres, identificadores, rutas, tamaños y fechas para mostrar y actualizar la carpeta. Lee contenido y envía datos a Google Drive para abrir, crear, modificar, mover o eliminar archivos según tus instrucciones o las de programas con acceso al montaje.</p>
+      <p>El cliente se comunica directamente con Google mediante HTTPS. El proyecto no mantiene un servidor intermediario, no vende ni comparte datos de Drive con terceros y no los usa para publicidad, perfiles ni entrenamiento de modelos. El uso de estos datos se limita al montaje y sus operaciones, conforme a los requisitos de uso limitado de la <a href="https://developers.google.com/terms/api-services-user-data-policy">política de datos de las API de Google</a>.</p>
+      <h2>Almacenamiento y protección</h2>
+      <p>Las credenciales y los tokens permanecen en la configuración local de rclone hasta que los elimines o reemplaces. La caché de escrituras guarda en disco archivos nuevos o modificados hasta completar la subida y puede conservar copias según los límites de limpieza configurados. Protege ambas ubicaciones con permisos de usuario y evita compartirlas.</p>
+      <h2>Cómo revocar el acceso y borrar los datos</h2>
+      <ol>
+        <li>Cierra los archivos, comprueba que hayan terminado las subidas y desmonta la unidad. Borrar la caché antes puede hacerte perder cambios.</li>
+        <li>En las <a href="https://myaccount.google.com/connections">conexiones de tu cuenta de Google</a>, selecciona Jaime Drive Sync y retira su acceso.</li>
+        <li>En <code>rclone config</code>, elimina solo la conexión de este montaje. Usa <code>rclone config paths</code> para localizar la caché y borra únicamente los datos de esa conexión. Revisa también las copias que hayas guardado aparte.</li>
+      </ol>
+      <p>Revocar el acceso no borra las copias locales ni los originales de Drive. Para eliminar los originales, hazlo en Google Drive y revisa su papelera. Los cambios en archivos compartidos pueden afectar a otras personas.</p>
+      <h2 id="soporte">Contacto de soporte</h2>
+      <p>Para consultas sobre privacidad o eliminación, selecciona el nombre Jaime Drive Sync en la pantalla de consentimiento de Google y escribe al correo de soporte que aparece allí. No envíes tokens, archivos de configuración ni documentos privados.</p>
+    </article>
+  </main>
+  <footer>
+    <span>Jaime Drive Sync · Proyecto personal</span>
+    <a href="index.html">Volver al inicio</a>
+  </footer>
+</body>
+</html>
